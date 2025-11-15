@@ -1,0 +1,7 @@
+{
+  "name": "Obeo AI EduVerse",
+  "description": "A comprehensive platform for educators to generate multimodal course content using AI, and for students to learn in an interactive, gamified environment with an AI assistant for doubt clarification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
